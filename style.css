@@ -1,0 +1,265 @@
+* {margin: 0,; padding: 0; font-size: 100%; box-sizing: border-box; font-family: 'Open Sans', sans-serif ;}
+
+nav, ul{
+    list-style: none;}
+    a {text-decoration: none; cursor: pointer; opacity: 0.9;}
+    a:hover { opacity: 1;
+    }
+    /* HEADER */
+header {background-color: rgb(255, 255, 255); 
+    width: 100%; /*Define o tamanho da Desejado*/
+    position: relative; 
+    top:0; 
+    left: 0;
+    display: flex; /*Ativa o Flexbox*/
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+} 
+
+img{
+    width: 100px;/*Define o tamanho da Desejado dá iamgem*/
+    display: flex;/*Ativa o Flexbox*/
+    align-items: center;
+}
+
+   
+
+header nav{ display: flex;}
+header li a {color: #ffffff;}
+header li{ margin: 0 15px;} /*Afata o texto da imagem*/
+header li:first-child {margin-left: 0;}
+header li:last-child{margin-right:0;}
+@media (max-width: 700px){
+    header {flex-direction:column;}
+    header img {margin-bottom: 15px;}
+}
+/*Garante que a imagem cubra toda a área dispnivel*/
+/*Define a iagem de fundo*/
+.hero{
+    background-image: url("imagens/lindo.jpg");
+    background-size: cover; /*Garante que a imagem cubra toda a área dispnivel*/
+    background-position: center;/*Centraliza a imagem*/
+    background-attachment: fixed;/*Fixa a imagem para que ela não role com página (Opcioal)*/
+    min-height: 100vh; /*Define uma altura minima para garatir que o body ocupe a tela toda*/
+    color: #00e5f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.hero h1{font-size: 3.2rem;
+          margin-bottom: 15px;
+          text-align: center;
+        }
+.hero h3{font-size: 2rem; 
+        margin-bottom: 15px;
+        text-align: center;
+        
+    }        
+.hero .btn{background-color: #fff;
+            border-radius:  10px color #191c03; 
+            padding: 20px 50px; 
+            text-transform: uppercase;
+        }
+
+@media (max-width: 700px){
+    .hero h1{font-size: 2.5rem;}
+    .hero h3{font-size:1.5rem;}
+}
+
+/*Define o tamanho da Desejado dá iamgem*/
+
+.conheca-o-hotel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 50px;
+}
+.conheca-o-hotel h3 {
+    font-size: 2rem;
+    margin-bottom: 35px;
+    color: #191c03;
+    text-align: center;
+}
+.conheca-o-hotel p{
+    max-width: 800px;
+    margin-bottom: 35px;
+   color:  #191c03;
+   text-align: center;
+}
+.conheca-o-hotel hr{
+    width: 200px; height: 2px; 
+    background-color: #191c03;
+    margin-bottom: 70px;
+    border: none;
+}
+.conheca-o-hotel .grid {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.conheca-o-hotel .grid li {
+    height: 350px;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    }
+    .conheca-o-hotel li.small {
+        flex-basis: 40%;
+        box-shadow: #191c03;
+        border-radius: 8px;
+}
+.conheca-o-hotel li.large {
+        flex-basis: 40%;
+        box-shadow: #191c03;
+        border-radius: 8px;
+   
+}
+@media (max-width: 700px){
+    .conheca-o-hotel li.small, .conheca-o-hotel li.large{flex-basis: 100%;}
+}
+
+/*Caracteristicas*/
+  
+.caracteristicas {
+    display: flex;
+    background-color: #3b4110;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 50px;
+}
+.caracteristicas h3 {
+    font-size: 2rem;
+    margin-bottom: 35px;
+    color: #fff;
+    text-align: center;
+}
+.caracteristicas p{
+    max-width: 800px;
+    margin-bottom: 35px;
+   color:  #fff;
+   text-align: center;
+}
+.caracteristicas hr{
+    width: 200px; height: 2px; 
+    background-color: #fff;
+    margin-bottom: 70px;
+    border: none;
+
+}
+.caracteristicas .grid{
+    width: 100%;
+    display: flex;
+}
+.caracteristicas .grid li{
+    padding: 0 30px;
+    text-align: center;
+
+}
+.caracteristicas .grid li i{
+    color:#c3c63b;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.caracteristicas .grid li h4{
+    font-size: 1.5rem;
+    color: #c3c63b;
+    margin-bottom: 30px;
+}
+@media (max-width: 850px){
+   .caracteristicas .grid{flex-direction: column;}
+}
+
+/*NEWSLETTER*/
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 50px;
+}
+
+.newsletter h3{
+    font-size: 1.5rem;
+    color: #191c03;
+    margin-bottom: 30px;
+  }
+  .newsletter hr{
+    width: 200px; height: 2px; 
+    background-color: #191c03;;
+    margin-bottom: 70px;
+    border: none;
+
+}
+.newsletter p{
+    max-width: 800px;
+    margin-bottom: 35px;
+   color:#191c03;;
+   text-align: center;
+}
+.newsletter form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 800px;
+}
+.newsletter input{
+    padding: 15px;
+    border: 1px solid #c3c63b;
+    border-radius: 3px;
+    margin-right: 10px;
+    flex: 1;
+}
+.newsletter button{
+    padding: 15px;
+    background-color: #c3c63b;
+    color: #191c03;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+@media (max-width: 700px){
+   .newsletter input{flex-basis: 100%;
+    margin-bottom: 15px;}
+}
+
+/*FOOTER*/
+footer{
+    display: flex;/*Corrigido de fonte-display para display*/
+    flex-direction: column;
+    background-color: #0c031c;
+    padding: 50px;
+    align-items: center;/*Centraliza verticalmente*/
+    justify-content: center;
+    width: 100%;/*Garante que o footer o cupa a largura total*/
+    box-sizing: border-box;/*Garante que o padding não aumentaa largura além de 100%*/
+    
+}
+footer ul{
+    display: flex;
+     justify-content: center;/*Garante que os Ícones fiquem centralizados dentro de lista*/
+    list-style: none;/*Recomendado para remover marcadores de lista*/
+    padding: 0;/*Remove padding padrão que desalinha*/
+    margin: 25px 0;
+    color: #fff;  
+}
+footer li{
+    margin-right: 10px;
+}
+footer ul li:last-child {margin-right: 0;}
+footer ul li a{ 
+    border: #c3c63b;
+    font-size: 2rem;
+}
+footer p{
+    color: #c3c63b;
+    text-align: center;
+}
